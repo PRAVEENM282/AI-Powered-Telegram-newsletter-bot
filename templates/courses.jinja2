@@ -1,0 +1,7 @@
+Here are the important course reminders for a student in the {{ program }} program:
+
+{% for course in courses %}
+- {{ course.name }}: {{ course.reminder }} (Due: {{ course.due_date }})
+{% endfor %}
+
+Please write a brief, helpful, and motivating summary of these academic reminders for a student newsletter. Emphasize the importance of staying on top of these tasks. Do not include a greeting or sign-off, just the summary text.

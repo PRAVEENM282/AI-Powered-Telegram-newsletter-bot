@@ -1,0 +1,7 @@
+Here is the weather forecast for the campus ({{ location }}):
+
+{% for day in forecast %}
+- {{ day.date }}: {{ day.condition }}, High: {{ day.high }}°C, Low: {{ day.low }}°C
+{% endfor %}
+
+Please write a brief, practical summary of this weather outlook for a student newsletter. Advise students on what to wear or expect (e.g., umbrella needed, warm jacket). Do not include a greeting or sign-off, just the summary text.

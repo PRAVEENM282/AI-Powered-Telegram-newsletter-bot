@@ -1,0 +1,7 @@
+Here are the campus dining specials for this week:
+
+{% for special in specials %}
+- {{ special.location }} ({{ special.meal }} on {{ special.date }}): {{ special.special_description }}
+{% endfor %}
+
+Please write an appetizing, short, and exciting summary of these dining specials for a student newsletter. Focus on making the food sound delicious and highlighting deals. Do not include a greeting or sign-off, just the summary text.

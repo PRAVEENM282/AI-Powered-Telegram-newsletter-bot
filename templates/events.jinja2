@@ -1,0 +1,7 @@
+Here are the upcoming campus events for this week:
+
+{% for event in events %}
+- {{ event.name }} on {{ event.date }}: {{ event.description }}
+{% endfor %}
+
+Please write a brief, engaging, and enthusiastic summary of these events for a student newsletter. Focus on encouraging students to attend. Do not include a greeting or sign-off, just the summary text.
